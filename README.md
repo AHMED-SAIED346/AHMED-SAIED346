@@ -1,59 +1,86 @@
-<p align="center">
-  <a href="https://github.com/Ahmed-Saied346">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=أهلاً+بكم+في+مساحتي+الرقمية;شغف+بالإبداع+وتطوير+الويب&font=Cairo&weight=700&size=28&center=true&color=00F2FE&pause=1500" alt="Typing SVG" />
-  </a>
-</p>
+<div align="center">
 
-<h1 align="center">Hi, I'm Ahmed Saied 🚀</h1>
+# Ahmed Said 👋
 
-<h3 align="center">
-  Software Engineer | Frontend Developer | MERN Stack Specialist
-</h3>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Frontend+Developer;React.js+%7C+JavaScript;Building+and+Learning+Every+Day" alt="Typing SVG" />
 
-<p align="center">
-  <em align="center">Building robust, scalable, and user-centric web applications with modern technologies.</em>
-</p>
+### Frontend Developer | React.js | JavaScript
+
+Building responsive web experiences and turning ideas into interactive interfaces.
 
 <br/>
 
-<p align="center">
-  <a href="https://github.com/Ahmed-Saied346">
-    <img src="https://komarev.com/ghpvc/?username=Ahmed-Saied346&style=flat-square&color=00F2FE" height="25" alt="Profile Views"/>
-  </a>
-</p>
+<img src="https://komarev.com/ghpvc/?username=AHMED-SAIED346&style=for-the-badge&color=blue" alt="Profile Views"/>
+
+</div>
 
 ---
 
-## 🛠️ Technical Skills & Tools
+## 👨‍💻 About Me
 
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,nodejs,express,mongodb,git,github,vscode&perline=7" alt="My Skills" />
-  </a>
-</p>
+- 🌱 Currently learning **React.js** and improving my JavaScript skills.
+- 💻 Interested in building responsive and interactive web applications.
+- 🧠 Focused on understanding programming concepts and solving problems.
+- 🚀 Working on practical projects to improve my development skills.
+- 🎯 My goal is to become a professional Frontend Developer.
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,git,github,vscode" />
+
+</div>
+
+## 📚 Currently Learning & Exploring
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,tailwind,nextjs" />
+
+</div>
+
+## 🚀 Featured Projects
+
+| Project | Description | Technologies |
+|---|---|---|
+| React Counter App | Interactive counter application | React, JavaScript |
+| React Todo List | Task management application | React, MUI, Context API |
+
+[Explore My Repositories](https://github.com/AHMED-SAIED346?tab=repositories)
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=AHMED-SAIED346&show_icons=true&theme=tokyonight&hide_border=true" />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AHMED-SAIED346&layout=compact&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=AHMED-SAIED346&theme=tokyonight&hide_border=true" />
+
+</div>
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+<a href="https://github.com/AHMED-SAIED346">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+<!-- Add your LinkedIn profile link here -->
+
+<!-- Add your professional email here -->
+
+</div>
 
 ---
 
-## 📤 Connect & Competitive Programming
+<div align="center">
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/ahmed-said-161789328/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/Ahmed-Saied346" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-101010?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-</p>
+### 💡 "Great things are built one line of code at a time."
 
----
-
-## 📊 GitHub Contribution Animation
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ahmed-Saied346/Ahmed-Saied346/output/snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Ahmed-Saied346/Ahmed-Saied346/output/snake.svg" />
-    <img alt="github-snake" src="https://raw.githubusercontent.com/Ahmed-Saied346/Ahmed-Saied346/output/snake.gif" width="100%" />
-  </picture>
-</p>
+</div>
