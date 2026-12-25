@@ -36,7 +36,7 @@ Building responsive web experiences and turning ideas into interactive interface
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=ts,tailwind,nextjs" />
+<img src="https://skillicons.dev/icons?i=ts,tailwind" />
 
 </div>
 
