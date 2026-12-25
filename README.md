@@ -44,8 +44,8 @@ Building responsive web experiences and turning ideas into interactive interface
 
 | Project | Description | Technologies |
 |---|---|---|
-| React Counter App | Interactive counter application | React, JavaScript |
-| React Todo List | Task management application | React, MUI, Context API |
+| [React Counter App](https://github.com/AHMED-SAIED346/react-counter-app) | Interactive counter application | React, JavaScript |
+| [React Todo List](https://github.com/AHMED-SAIED346/react-todo-list) | Task management application | React, MUI, Context API |
 
 [Explore My Repositories](https://github.com/AHMED-SAIED346?tab=repositories)
 
